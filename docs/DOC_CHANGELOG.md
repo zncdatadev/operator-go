@@ -7,6 +7,7 @@ This document tracks all changes made to the SDK documentation.
 ## [2026-12-13] (SDK dependency updates)
 
 - Update controller-runtime to v0.25.3 in the SDK and Trino example.
+- Align Kubernetes modules at v0.37.4 in both Go modules.
 
 ---
 
