@@ -185,6 +185,7 @@ metadata:
 spec:
   image:
     productVersion: "476"
+    # Development only. For a release, set the matching published platform version.
     kubedoopVersion: "0.0.0-dev"
 
   coordinators:
