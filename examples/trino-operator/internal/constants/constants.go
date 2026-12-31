@@ -26,7 +26,8 @@ const (
 	DefaultImageRepo = "quay.io/zncdatadev"
 	// DefaultImageProductVersion is the default Trino product version
 	DefaultImageProductVersion = "476"
-	// DefaultImageKubedoopVersion is the default kubedoop stack version
+	// DefaultImageKubedoopVersion is a development pin for this example.
+	// Production operators should supply their build version at reconcile time.
 	DefaultImageKubedoopVersion = "0.0.0-dev"
 	// ProductName is the product name used for image resolution
 	ProductName = "trino"
